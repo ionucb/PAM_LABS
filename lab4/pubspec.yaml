@@ -1,0 +1,28 @@
+name: gemstore
+description: "Lab 4 - GemStore: Flutter + REST API (HTTP), JSON serialization si Clean Architecture."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Cereri HTTP catre serviciul REST
+  http: ^1.2.2
+  # State management (BLoC / Cubit)
+  flutter_bloc: ^9.1.0
+  # Comparare de valori pentru entitati si stari
+  equatable: ^2.0.7
+  # Iconitele categoriilor primite de la API sunt SVG
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
